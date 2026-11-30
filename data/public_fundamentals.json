@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-29T03:10:31.068289+00:00",
+  "generated_utc": "2026-11-30T03:39:15.746306+00:00",
   "source_note": "Public market characteristics refreshed independently from the private research pipeline. Forward P/E uses public forward P/E or price/forward-EPS fallback. Reverse DCF uses a simplified 10-year FCF model with 9% WACC and 3% terminal growth.",
   "companies": [
     {
@@ -170,7 +170,7 @@
     {
       "company": "Sanofi",
       "aliases": [],
-      "forward_pe": 9.83137,
+      "forward_pe": 9.7792425,
       "revenue_growth": 0.157,
       "operating_margin": 0.22275999,
       "roe": 0.057150003,
