@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-03T21:43:25.113095+00:00",
+  "generated_utc": "2026-12-04T11:11:58.664273+00:00",
   "source_note": "Public market characteristics refreshed independently from the private research pipeline. Forward P/E uses public forward P/E or price/forward-EPS fallback. Reverse DCF uses a simplified 10-year FCF model with 9% WACC and 3% terminal growth.",
   "companies": [
     {
@@ -50,7 +50,7 @@
     {
       "company": "JPMorgan Chase & Co.",
       "aliases": [],
-      "forward_pe": 12.496315,
+      "forward_pe": 12.5027075,
       "revenue_growth": 0.102,
       "operating_margin": 0.44787997,
       "roe": 0.18013,
@@ -80,7 +80,7 @@
     {
       "company": "Chevron Corporation",
       "aliases": [],
-      "forward_pe": 12.882844,
+      "forward_pe": 12.823556,
       "revenue_growth": 0.348,
       "operating_margin": 0.15105,
       "roe": 0.13853,
@@ -140,12 +140,12 @@
     {
       "company": "Schneider Electric SE",
       "aliases": [],
-      "forward_pe": 18.891148,
+      "forward_pe": 18.42661,
       "revenue_growth": 0.098,
       "operating_margin": 0.17915002,
       "roe": 0.18620001,
       "reverse_dcf": {
-        "implied_annual_fcf_growth": 0.09871958894962096,
+        "implied_annual_fcf_growth": 0.09580858704670969,
         "wacc": 0.09,
         "terminal_growth": 0.03,
         "forecast_years": 10,
