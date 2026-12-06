@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T03:44:43.661517+00:00",
+  "generated_utc": "2026-12-06T03:24:45.298523+00:00",
   "source_note": "Public market characteristics refreshed independently from the private research pipeline. Forward P/E uses public forward P/E or price/forward-EPS fallback. Reverse DCF uses a simplified 10-year FCF model with 9% WACC and 3% terminal growth.",
   "companies": [
     {
@@ -20,7 +20,7 @@
     {
       "company": "Advanced Micro Devices, Inc.",
       "aliases": [],
-      "forward_pe": 25.577368,
+      "forward_pe": 25.622822,
       "revenue_growth": 0.447,
       "operating_margin": 0.17820999,
       "roe": 0.1196,
@@ -35,7 +35,7 @@
     {
       "company": "Microsoft Corporation",
       "aliases": [],
-      "forward_pe": 18.573696,
+      "forward_pe": 18.592152,
       "revenue_growth": 0.188,
       "operating_margin": 0.47104,
       "roe": 0.34221,
@@ -65,7 +65,7 @@
     {
       "company": "Alphabet Inc.",
       "aliases": [],
-      "forward_pe": 18.656136,
+      "forward_pe": 18.52317,
       "revenue_growth": 0.247,
       "operating_margin": 0.33321,
       "roe": 0.44286,
@@ -80,7 +80,7 @@
     {
       "company": "Chevron Corporation",
       "aliases": [],
-      "forward_pe": 12.822348,
+      "forward_pe": 12.881568,
       "revenue_growth": 0.348,
       "operating_margin": 0.15105,
       "roe": 0.13853,
@@ -155,7 +155,7 @@
     {
       "company": "TotalEnergies SE",
       "aliases": [],
-      "forward_pe": 7.198842,
+      "forward_pe": 7.310544,
       "revenue_growth": 0.411,
       "operating_margin": 0.16996,
       "roe": 0.17828,
@@ -170,7 +170,7 @@
     {
       "company": "Sanofi",
       "aliases": [],
-      "forward_pe": 9.917297,
+      "forward_pe": 9.910625,
       "revenue_growth": 0.157,
       "operating_margin": 0.22275999,
       "roe": 0.057150003,
@@ -215,7 +215,7 @@
     {
       "company": "Lumentum Holdings Inc.",
       "aliases": [],
-      "forward_pe": 14.398325,
+      "forward_pe": 14.447248,
       "revenue_growth": 1.365,
       "operating_margin": 0.23354,
       "roe": -2.45788,
