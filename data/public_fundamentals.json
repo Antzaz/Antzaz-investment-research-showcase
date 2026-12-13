@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T11:56:18.676980+00:00",
+  "generated_utc": "2026-12-13T09:44:35.189647+00:00",
   "source_note": "Public market characteristics refreshed independently from the private research pipeline. Forward P/E uses public forward P/E or price/forward-EPS fallback. Reverse DCF uses a simplified 10-year FCF model with 9% WACC and 3% terminal growth.",
   "companies": [
     {
@@ -35,7 +35,7 @@
     {
       "company": "Microsoft Corporation",
       "aliases": [],
-      "forward_pe": 18.175276,
+      "forward_pe": 18.157234,
       "revenue_growth": 0.188,
       "operating_margin": 0.47104,
       "roe": 0.34221,
@@ -80,7 +80,7 @@
     {
       "company": "Chevron Corporation",
       "aliases": [],
-      "forward_pe": 11.987031,
+      "forward_pe": 12.030643,
       "revenue_growth": 0.348,
       "operating_margin": 0.15043999,
       "roe": 0.13853,
@@ -155,7 +155,7 @@
     {
       "company": "TotalEnergies SE",
       "aliases": [],
-      "forward_pe": 6.8439136,
+      "forward_pe": 6.7393413,
       "revenue_growth": 0.411,
       "operating_margin": 0.16996,
       "roe": 0.17828,
@@ -170,7 +170,7 @@
     {
       "company": "Sanofi",
       "aliases": [],
-      "forward_pe": 5.304217,
+      "forward_pe": 9.743924,
       "revenue_growth": 0.157,
       "operating_margin": 0.22275999,
       "roe": 0.057150003,
