@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-19T01:31:44.593531+00:00",
+  "generated_utc": "2026-12-20T01:18:18.347763+00:00",
   "source_note": "Public market characteristics refreshed independently from the private research pipeline. Forward P/E uses public forward P/E or price/forward-EPS fallback. Reverse DCF uses a simplified 10-year FCF model with 9% WACC and 3% terminal growth.",
   "companies": [
     {
@@ -185,7 +185,7 @@
     {
       "company": "Cummins Inc.",
       "aliases": [],
-      "forward_pe": 12.827645,
+      "forward_pe": 12.831805,
       "revenue_growth": 0.135,
       "operating_margin": 0.11837,
       "roe": 0.25047,
