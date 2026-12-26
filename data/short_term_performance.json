@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25T02:43:12+00:00",
+  "generated_utc": "2026-12-26T02:31:36+00:00",
   "as_of": "2026-12-24",
   "portfolio_inception_date": "2026-06-02",
   "previous_trading_date": "2026-12-23",
@@ -39,9 +39,9 @@
     {
       "period": "6M",
       "sessions": 126,
-      "portfolio_return": 0.08806322190000393,
+      "portfolio_return": 0.08806321467189204,
       "benchmark_return": 0.02125886564985402,
-      "excess_return": 0.06680435625014991
+      "excess_return": 0.06680434902203802
     },
     {
       "period": "1Y",
@@ -67,16 +67,16 @@
     {
       "period": "YTD",
       "sessions": 144,
-      "portfolio_return": 0.052268091886324086,
-      "benchmark_return": -0.01599711937288295,
-      "excess_return": 0.06826521125920704
+      "portfolio_return": 0.05226808875643063,
+      "benchmark_return": -0.01599719921022813,
+      "excess_return": 0.06826528796665876
     },
     {
       "period": "Since inception",
       "sessions": 144,
-      "portfolio_return": 0.052268091886324086,
-      "benchmark_return": -0.01599711937288295,
-      "excess_return": 0.06826521125920704
+      "portfolio_return": 0.05226808875643063,
+      "benchmark_return": -0.01599719921022813,
+      "excess_return": 0.06826528796665876
     }
   ],
   "coverage": {

@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25T02:43:09.930819+00:00",
+  "generated_utc": "2026-12-26T02:31:33.637915+00:00",
   "source_note": "Public market characteristics refreshed independently from the private research pipeline. Forward P/E uses public forward P/E or price/forward-EPS fallback. Reverse DCF uses a simplified 10-year FCF model with 9% WACC and 3% terminal growth.",
   "companies": [
     {
@@ -65,7 +65,7 @@
     {
       "company": "Alphabet Inc.",
       "aliases": [],
-      "forward_pe": 19.02212,
+      "forward_pe": 18.938486,
       "revenue_growth": 0.247,
       "operating_margin": 0.33321,
       "roe": 0.44286,
