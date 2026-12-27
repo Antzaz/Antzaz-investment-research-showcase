@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-26T02:31:33.637915+00:00",
+  "generated_utc": "2026-12-27T01:47:33.554448+00:00",
   "source_note": "Public market characteristics refreshed independently from the private research pipeline. Forward P/E uses public forward P/E or price/forward-EPS fallback. Reverse DCF uses a simplified 10-year FCF model with 9% WACC and 3% terminal growth.",
   "companies": [
     {
@@ -20,7 +20,7 @@
     {
       "company": "Advanced Micro Devices, Inc.",
       "aliases": [],
-      "forward_pe": 27.32568,
+      "forward_pe": 27.272253,
       "revenue_growth": 0.447,
       "operating_margin": 0.17820999,
       "roe": 0.1196,
@@ -35,7 +35,7 @@
     {
       "company": "Microsoft Corporation",
       "aliases": [],
-      "forward_pe": 19.2601,
+      "forward_pe": 19.279236,
       "revenue_growth": 0.188,
       "operating_margin": 0.47104,
       "roe": 0.34221,
@@ -80,7 +80,7 @@
     {
       "company": "Chevron Corporation",
       "aliases": [],
-      "forward_pe": 12.904166,
+      "forward_pe": 12.904159,
       "revenue_growth": 0.348,
       "operating_margin": 0.15043999,
       "roe": 0.13853,
@@ -110,7 +110,7 @@
     {
       "company": "Universal Health Services, Inc.",
       "aliases": [],
-      "forward_pe": 8.68317,
+      "forward_pe": 8.606862,
       "revenue_growth": 0.053,
       "operating_margin": 0.108500004,
       "roe": 0.1974,
@@ -155,7 +155,7 @@
     {
       "company": "TotalEnergies SE",
       "aliases": [],
-      "forward_pe": 6.8078256,
+      "forward_pe": 6.9761634,
       "revenue_growth": 0.411,
       "operating_margin": 0.16996,
       "roe": 0.17828,
@@ -170,7 +170,7 @@
     {
       "company": "Sanofi",
       "aliases": [],
-      "forward_pe": 9.977445,
+      "forward_pe": 5.440763,
       "revenue_growth": 0.157,
       "operating_margin": 0.22275999,
       "roe": 0.057150003,
@@ -215,7 +215,7 @@
     {
       "company": "Lumentum Holdings Inc.",
       "aliases": [],
-      "forward_pe": 15.744595,
+      "forward_pe": 15.770445,
       "revenue_growth": 1.365,
       "operating_margin": 0.23354,
       "roe": -2.45788,
