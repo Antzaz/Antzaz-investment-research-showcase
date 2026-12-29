@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-28T02:17:55+00:00",
-  "as_of": "2026-12-24",
+  "generated_utc": "2026-12-29T04:21:19+00:00",
+  "as_of": "2026-12-28",
   "portfolio_inception_date": "2026-06-02",
-  "previous_trading_date": "2026-12-23",
+  "previous_trading_date": "2026-12-24",
   "benchmark": "S&P 500",
   "benchmark_proxy": "SPY",
   "methodology": "Current published portfolio weights applied to adjusted close returns. Foreign/local-market prices are aligned to S&P 500 trading dates by carrying forward only already-observed closes; no backward-fill or future price is used. Portfolio inception is 2026-06-02; periods longer than the available inception history are not shown as returns. Returns use current published weights and are not transaction-based realized performance.",
@@ -11,79 +11,79 @@
     {
       "period": "1D",
       "sessions": 1,
-      "portfolio_return": 0.004357850648249784,
-      "benchmark_return": 0.007883527596667994,
-      "excess_return": -0.0035256769484182104
+      "portfolio_return": -7.816178434927323e-05,
+      "benchmark_return": -0.002228987507181812,
+      "excess_return": 0.002150825722832539
     },
     {
       "period": "1W",
       "sessions": 5,
-      "portfolio_return": 0.03249495519126899,
-      "benchmark_return": 0.03268253568323365,
-      "excess_return": -0.0001875804919646562
+      "portfolio_return": 0.020094580735362744,
+      "benchmark_return": 0.015383772413778196,
+      "excess_return": 0.0047108083215845475
     },
     {
       "period": "1M",
       "sessions": 21,
-      "portfolio_return": 0.050293750437043094,
-      "benchmark_return": 0.03319974694634342,
-      "excess_return": 0.017094003490699672
+      "portfolio_return": 0.058054184304683565,
+      "benchmark_return": 0.0338886186167866,
+      "excess_return": 0.02416556568789696
     },
     {
       "period": "3M",
       "sessions": 63,
-      "portfolio_return": -0.036608213888944086,
-      "benchmark_return": -0.03721608998653558,
-      "excess_return": 0.0006078760975914976
+      "portfolio_return": -0.02699542947439615,
+      "benchmark_return": -0.03215998475884707,
+      "excess_return": 0.005164555284450922
     },
     {
       "period": "6M",
       "sessions": 126,
-      "portfolio_return": 0.08806321204968004,
-      "benchmark_return": 0.021258865649855352,
-      "excess_return": 0.06680434639982469
+      "portfolio_return": 0.06993802264303439,
+      "benchmark_return": 0.0024669632865776947,
+      "excess_return": 0.0674710593564567
     },
     {
       "period": "1Y",
-      "sessions": 144,
+      "sessions": 145,
       "portfolio_return": null,
       "benchmark_return": null,
       "excess_return": null
     },
     {
       "period": "MTD",
-      "sessions": 18,
-      "portfolio_return": 0.026739025334858724,
-      "benchmark_return": 0.013266619534339164,
-      "excess_return": 0.01347240580051956
+      "sessions": 19,
+      "portfolio_return": 0.026658773580577444,
+      "benchmark_return": 0.01100806089795281,
+      "excess_return": 0.015650712682624635
     },
     {
       "period": "QTD",
-      "sessions": 60,
-      "portfolio_return": -0.026423125918099255,
-      "benchmark_return": -0.026207522286434415,
-      "excess_return": -0.0002156036316648402
+      "sessions": 61,
+      "portfolio_return": -0.026499222423778668,
+      "benchmark_return": -0.028378093553845574,
+      "excess_return": 0.0018788711300669059
     },
     {
       "period": "YTD",
-      "sessions": 144,
-      "portfolio_return": 0.05226808922549919,
-      "benchmark_return": -0.015997199210227797,
-      "excess_return": 0.06826528843572699
+      "sessions": 145,
+      "portfolio_return": 0.05218582930872495,
+      "benchmark_return": -0.01819052916022046,
+      "excess_return": 0.07037635846894541
     },
     {
       "period": "Since inception",
-      "sessions": 144,
-      "portfolio_return": 0.05226808922549919,
-      "benchmark_return": -0.015997199210227797,
-      "excess_return": 0.06826528843572699
+      "sessions": 145,
+      "portfolio_return": 0.05218582930872495,
+      "benchmark_return": -0.01819052916022046,
+      "excess_return": 0.07037635846894541
     }
   ],
   "coverage": {
-    "aligned_daily_observations": 2512,
+    "aligned_daily_observations": 2511,
     "portfolio_components": 15,
-    "analysis_start": "2016-12-28",
+    "analysis_start": "2016-12-30",
     "portfolio_inception_date": "2026-06-02",
-    "analysis_end": "2026-12-24"
+    "analysis_end": "2026-12-28"
   }
 }
