@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T03:02:01+00:00",
+  "generated_utc": "2027-01-02T02:50:08+00:00",
   "as_of": "2026-12-31",
   "portfolio_inception_date": "2026-06-02",
   "previous_trading_date": "2026-12-30",
@@ -11,37 +11,37 @@
     {
       "period": "1D",
       "sessions": 1,
-      "portfolio_return": -0.004918516420932106,
+      "portfolio_return": -0.004877797709556986,
       "benchmark_return": -0.008497707448512748,
-      "excess_return": 0.0035791910275806416
+      "excess_return": 0.003619909738955762
     },
     {
       "period": "1W",
       "sessions": 5,
-      "portfolio_return": -0.010690339598214083,
+      "portfolio_return": -0.010649857069710444,
       "benchmark_return": -0.015018285033779999,
-      "excess_return": 0.004327945435565916
+      "excess_return": 0.0043684279640695545
     },
     {
       "period": "1M",
       "sessions": 21,
-      "portfolio_return": -0.0034786774017281363,
+      "portfolio_return": -0.0034378997721734583,
       "benchmark_return": -0.01797104806712846,
-      "excess_return": 0.014492370665400323
+      "excess_return": 0.014533148294955
     },
     {
       "period": "3M",
       "sessions": 63,
-      "portfolio_return": -0.04231033422139918,
+      "portfolio_return": -0.04227114558234668,
       "benchmark_return": -0.050028794052194736,
-      "excess_return": 0.007718459830795554
+      "excess_return": 0.007757648469848055
     },
     {
       "period": "6M",
       "sessions": 126,
-      "portfolio_return": 0.048729756137615876,
+      "portfolio_return": 0.048772670689931186,
       "benchmark_return": -0.0231065746815986,
-      "excess_return": 0.07183633081921448
+      "excess_return": 0.07187924537152979
     },
     {
       "period": "1Y",
@@ -53,30 +53,30 @@
     {
       "period": "MTD",
       "sessions": 22,
-      "portfolio_return": 0.01135550038352684,
+      "portfolio_return": 0.011396885027294523,
       "benchmark_return": -0.009757511359631654,
-      "excess_return": 0.021113011743158494
+      "excess_return": 0.021154396386926178
     },
     {
       "period": "QTD",
       "sessions": 64,
-      "portfolio_return": -0.04101012749411592,
+      "portfolio_return": -0.040970885650634115,
       "benchmark_return": -0.04833469497544007,
-      "excess_return": 0.007324567481324151
+      "excess_return": 0.007363809324805959
     },
     {
       "period": "YTD",
       "sessions": 148,
-      "portfolio_return": 0.03650206379996335,
+      "portfolio_return": 0.036544470678838925,
       "benchmark_return": -0.038356377780453865,
-      "excess_return": 0.07485844158041721
+      "excess_return": 0.07490084845929279
     },
     {
       "period": "Since inception",
       "sessions": 148,
-      "portfolio_return": 0.03650206379996335,
+      "portfolio_return": 0.036544470678838925,
       "benchmark_return": -0.038356377780453865,
-      "excess_return": 0.07485844158041721
+      "excess_return": 0.07490084845929279
     }
   ],
   "coverage": {
